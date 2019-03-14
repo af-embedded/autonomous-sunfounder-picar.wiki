@@ -27,7 +27,7 @@ The main programming language is Python.
 
 The Raspberry Pi is a series of small single-board computers developed in the United Kingdom by the Raspberry Pi Foundation to promote teaching of basic computer science in schools and in developing countries. The original model became far more popular than anticipated, selling outside its target market for uses such as robotics. It does not include peripherals (such as keyboards and mice) and cases.
 
-**![Raspberry pi](C:\Users\A550546\Desktop\Car project)**
+
  
 The latest version is Raspberry Pi 3 Model B+ which has 1GB RAM, 1.4 GHz 64-bit quad core processor, on-board Wifi, Bluetooth, 4 USB ports, HDMI connector and a three-times faster gigabit Ethernet.
 Link to start with Raspberry Pi: https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up/2
