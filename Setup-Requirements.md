@@ -22,8 +22,9 @@ In addition to the above hardware you will need:
 
 # Software Requirements
 The following software is required on the Raspberry Pi
+
 | Software        | Purpose                   | Instructions                                    |
 | ----------      | ------------------------- | ----------------------------------------------- |
-| Raspbian        | Operating System          | https://www.raspberrypi.org/documentation/installation/installing-images/README.md  |
+| Raspbian        | Operating System          | [raspberrypi.org](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)  |
 | Python 3.5+     | Programming language      |                                                 |
 | Python OpenCV 3 | Image Processing          |                                                 |
