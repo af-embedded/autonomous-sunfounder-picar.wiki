@@ -4,5 +4,7 @@ The Raspberry Pi is a series of small single-board computers developed in the Un
 
  
 The latest version is Raspberry Pi 3 Model B+ which has 1GB RAM, 1.4 GHz 64-bit quad core processor, onboard Wifi, Bluetooth, 4 USB ports, HDMI connector and a three-times faster gigabit Ethernet.
+
 Link to start with Raspberry Pi: https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up/2
+
 Link for setting up VNC: https://www.raspberrypi.org/documentation/remote-access/vnc/README.md
