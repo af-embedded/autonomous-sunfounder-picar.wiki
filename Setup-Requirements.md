@@ -1,3 +1,4 @@
+# Hardware Requirements
 The following components are required for the car
 
 | Component                              |  Purpose               | Vendor                                                     | Purchased From                                      |
@@ -18,3 +19,11 @@ In addition to the above hardware you will need:
 * A soldering iron. To solder the headers on the IMU sensor
 * Tape or zip-ties to hold the wheel-encoder wires in place
 * MicroSD card reader or jacket to burn OS image on the SD card
+
+# Software Requirements
+The following software is required on the Raspberry Pi
+| Software        | Purpose                   | Instructions                                    |
+| ----------      | ------------------------- | ----------------------------------------------- |
+| Raspbian        | Operating System          | https://www.raspberrypi.org/documentation/installation/installing-images/README.md  |
+| Python 3.5+     | Programming language      |                                                 |
+| Python OpenCV 3 | Image Processing          |                                                 |
