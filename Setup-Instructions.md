@@ -4,8 +4,14 @@ Setting up the project requires the following steps
 2. Assemble the car
 3. Add the sensors
 
-# Set up the Raspberry Pi
+# Prerequisites
+Please make sure that you have read the setup requirements and that you have the
+required hardware before moving forward
 
-# Assemble the Car
+# Instructions
+To setup, the car, follow the below steps in their given order.
+## Set up the Raspberry Pi
 
-# Add the Sensors
+## Assemble the Car
+
+## Add the Sensors
