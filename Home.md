@@ -7,7 +7,7 @@
 * **Implementation:**
 1. **Sunfounder Car assembly guide.**
 1. **Ultrasonic sensor reading**
-1. **Ultrasonic sensor reading**
+1. **IMU sensor reading**
 1. **Wheel encoder sensor reading**
 1. **Image processing ball tracking**
 1. **car trajectory and control**
